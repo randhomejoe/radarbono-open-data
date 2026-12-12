@@ -1,0 +1,52 @@
+{
+  "title": "RadarBono Open Data: slot RTP by casino and Bonus Index (Spain, DGOJ-licensed operators)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-12",
+  "description": "<p>Open data from <a href=\"https://radarbono.es/\">RadarBono (radarbono.es)</a>: slot RTP shown by each DGOJ-licensed casino in Spain on its public game pages vs the provider's maximum RTP (https://radarbono.es/juegos/rtp-por-casino/), the monthly RadarBono Bonus Index of wagering requirements (https://radarbono.es/estudios/indice-bonos/), each with source URL and verification date. Updated monthly. Cite as &quot;RadarBono (radarbono.es)&quot; with a link.</p><p>Informational data, not a recommendation to gamble. 18+. Responsible gambling: www.juegoseguro.es</p>",
+  "creators": [
+    {
+      "name": "RadarBono",
+      "affiliation": "Parsly s. r. o."
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "spa",
+  "keywords": [
+    "gambling",
+    "online casino",
+    "slots",
+    "RTP",
+    "return to player",
+    "casino bonus",
+    "wagering requirement",
+    "Spain",
+    "DGOJ",
+    "consumer protection",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://radarbono.es/datos/",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://radarbono.es/juegos/rtp-por-casino/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://radarbono.es/estudios/indice-bonos/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://radarbono.es/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Spain Online Casino Slot RTP & Bonus Index",
+  "subtitle": "Slot RTP shown by each DGOJ-licensed casino vs provider max, and Bonus Index",
+  "id": "KAGGLE_USERNAME/spain-casino-slot-rtp-bonus-index",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "gambling",
+    "games",
+    "europe",
+    "tabular"
+  ],
+  "description": "See README.md. Source: RadarBono (radarbono.es) – https://radarbono.es/datos/ . 18+, informational data, not a recommendation to gamble.",
+  "resources": [
+    {
+      "path": "data/rtp-por-casino.csv",
+      "description": "Slot RTP by casino in Spain – https://radarbono.es/juegos/rtp-por-casino/"
+    },
+    {
+      "path": "data/indice-bonos/serie.csv",
+      "description": "RadarBono Bonus Index, monthly series – https://radarbono.es/estudios/indice-bonos/"
+    },
+    {
+      "path": "data/indice-bonos/serie.json",
+      "description": "RadarBono Bonus Index, monthly series (JSON)"
+    }
+  ]
+}

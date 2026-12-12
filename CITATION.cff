@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below and credit RadarBono (radarbono.es) with a link."
+type: dataset
+title: "RadarBono Open Data: slot RTP by casino and Bonus Index (Spain, DGOJ-licensed operators)"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: CC-BY-4.0
+url: "https://radarbono.es/datos/"
+repository: "https://github.com/randhomejoe/radarbono-open-data"
+authors:
+  - name: "RadarBono"
+    website: "https://radarbono.es/"
+    address: "Parsly s. r. o., Košice"
+    country: SK
+abstract: >-
+  Slot RTP shown by each casino licensed by Spain's gambling regulator (DGOJ) on its public game pages compared with the
+  provider's maximum RTP, and the monthly RadarBono Bonus Index of wagering requirements and deadlines of welcome bonuses,
+  each with the official source URL and verification date. Informational data, 18+.
+keywords:
+  - gambling
+  - online casino
+  - slots
+  - RTP
+  - return to player
+  - casino bonus
+  - wagering requirement
+  - Spain
+  - DGOJ
+  - consumer protection
+  - open data
