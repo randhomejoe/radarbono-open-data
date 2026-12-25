@@ -44,6 +44,10 @@ website; this repository is a versioned, citable mirror (GitHub, Zenodo DOI, Kag
 | RadarBono Bonus Index – monthly series (Índice RadarBono de bonos) | `data/indice-bonos/serie.csv`, `serie.json` | 1 month(s) | [https://radarbono.es/estudios/indice-bonos/](https://radarbono.es/estudios/indice-bonos/) |
 | RadarBono Bonus Index – bonuses in the 2026-12 edition | `data/indice-bonos/2026-12/indice-bonos-2026-12.csv`, `.json` | 105 | [https://radarbono.es/estudios/indice-bonos/2026-12/](https://radarbono.es/estudios/indice-bonos/2026-12/) |
 
+## Payment research supplement · 25 December 2026
+
+[Bizum and withdrawal disclosures in Spain / Bizum y transparencia de los retiros](data/pagos/2026-12-25/) includes two frozen CSV files and code to reproduce the counts. The [Bizum study](https://radarbono.es/estudios/bizum/) covers 41 brands and the [withdrawal table](https://radarbono.es/retiradas/) covers 43. The samples overlap. This supplement is separate from the original v1.0.0 release.
+
 ## 1. Slot RTP by casino in Spain (`data/rtp-por-casino.csv`)
 
 For each slot / casino game, the RTP (return to player) that each DGOJ-licensed casino **shows on the public page of the game on its
